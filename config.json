@@ -1,0 +1,10 @@
+
+{
+  "project_name": "Cloud-Gaming-PC",
+  "resolution": "1920x1080",
+  "refresh_rate": 60,
+  "desktop": "XFCE",
+  "gpu_check": true,
+  "steam": true,
+  "backup": false
+}
